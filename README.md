@@ -20,6 +20,8 @@ This project was built from scratch as part of my DevOps learning journey, focus
 ---
 
 ## Project Structure
+
+```
 linux-system-monitoring-toolkit/
 ├── cpu_check.sh
 ├── memory_check.sh
@@ -29,6 +31,7 @@ linux-system-monitoring-toolkit/
 ├── config.env
 ├── .gitignore
 └── README.md
+```
 
 ---
 
@@ -103,3 +106,9 @@ This project handles such cases gracefully using defensive checks instead of fai
 ## Author
 
 Mohammed Shafiq M
+
+---
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
